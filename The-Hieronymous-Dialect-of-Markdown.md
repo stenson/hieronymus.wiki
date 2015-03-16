@@ -1,4 +1,4 @@
-A brief & surely incomplete guide to the bizarre & ill-advised, highly _ad-hoc_ Markdown dialect employed by “Hieronymus” (the as-yet-un-open-sourced blogging platform developed for Tonal, the Goodhertz blog, and named for St. Jerome, he of the many biblical glosses, and Hieronymus Bosch, because — like his paintings — this dialect is full of weird characters.)
+A brief & surely incomplete guide to the bizarre & ill-advised, highly _ad-hoc_ Markdown dialect employed by “Hieronymus” (the Markdown parsing tool developed for [Tonal, the Goodhertz blog](http://tonal.goodhertz.co), and named for St. Jerome, he of the many biblical glosses, and Hieronymus Bosch, because — like his paintings — this dialect is full of weird characters.)
 
 ### Differences from Markdown
 
